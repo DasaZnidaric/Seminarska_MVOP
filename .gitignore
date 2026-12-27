@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+.env
+
+data/mtbs/
+data/bundles/
+
+.vscode/
+.DS_Store

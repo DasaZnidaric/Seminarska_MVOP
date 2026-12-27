@@ -1,0 +1,242 @@
+[
+    {
+        "fire": "Ross Fork Fire",
+        "fire_slug": "ross_fork",
+        "start_date": "2022-08-14",
+        "end_date": "2022-09-12",
+        "timezone": "UTC",
+        "case_id": "ross_fork_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Ross Fork Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Ross Fork Fire",
+        "fire_slug": "ross_fork",
+        "start_date": "2022-08-14",
+        "end_date": "2022-09-12",
+        "timezone": "UTC",
+        "case_id": "ross_fork_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Ross Fork Fire od 2022-08-14 do 2022-09-12 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Ross Fork Fire",
+        "fire_slug": "ross_fork",
+        "start_date": "2022-08-14",
+        "end_date": "2022-09-12",
+        "timezone": "UTC",
+        "case_id": "ross_fork_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Ross Fork Fire od 2022-08-14 do 2022-09-12 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    },
+    {
+        "fire": "Bootleg Fire",
+        "fire_slug": "bootleg",
+        "start_date": "2021-07-06",
+        "end_date": "2021-08-04",
+        "timezone": "UTC",
+        "case_id": "bootleg_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Bootleg Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Bootleg Fire",
+        "fire_slug": "bootleg",
+        "start_date": "2021-07-06",
+        "end_date": "2021-08-04",
+        "timezone": "UTC",
+        "case_id": "bootleg_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Bootleg Fire od 2021-07-06 do 2021-08-04 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Bootleg Fire",
+        "fire_slug": "bootleg",
+        "start_date": "2021-07-06",
+        "end_date": "2021-08-04",
+        "timezone": "UTC",
+        "case_id": "bootleg_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Bootleg Fire od 2021-07-06 do 2021-08-04 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    },
+    {
+        "fire": "Twentyfive Mile Fire",
+        "fire_slug": "twentyfive_mile",
+        "start_date": "2021-08-15",
+        "end_date": "2021-09-13",
+        "timezone": "UTC",
+        "case_id": "twentyfive_mile_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Twentyfive Mile Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Twentyfive Mile Fire",
+        "fire_slug": "twentyfive_mile",
+        "start_date": "2021-08-15",
+        "end_date": "2021-09-13",
+        "timezone": "UTC",
+        "case_id": "twentyfive_mile_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Twentyfive Mile Fire od 2021-08-15 do 2021-09-13 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Twentyfive Mile Fire",
+        "fire_slug": "twentyfive_mile",
+        "start_date": "2021-08-15",
+        "end_date": "2021-09-13",
+        "timezone": "UTC",
+        "case_id": "twentyfive_mile_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Twentyfive Mile Fire od 2021-08-15 do 2021-09-13 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    },
+    {
+        "fire": "Schneider Springs Fire",
+        "fire_slug": "schneider_springs",
+        "start_date": "2021-08-04",
+        "end_date": "2021-09-02",
+        "timezone": "UTC",
+        "case_id": "schneider_springs_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Schneider Springs Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Schneider Springs Fire",
+        "fire_slug": "schneider_springs",
+        "start_date": "2021-08-04",
+        "end_date": "2021-09-02",
+        "timezone": "UTC",
+        "case_id": "schneider_springs_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Schneider Springs Fire od 2021-08-04 do 2021-09-02 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Schneider Springs Fire",
+        "fire_slug": "schneider_springs",
+        "start_date": "2021-08-04",
+        "end_date": "2021-09-02",
+        "timezone": "UTC",
+        "case_id": "schneider_springs_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Schneider Springs Fire od 2021-08-04 do 2021-09-02 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    },
+    {
+        "fire": "Cooks Peak Fire",
+        "fire_slug": "cooks_peak",
+        "start_date": "2022-04-17",
+        "end_date": "2022-05-16",
+        "timezone": "UTC",
+        "case_id": "cooks_peak_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Cooks Peak Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Cooks Peak Fire",
+        "fire_slug": "cooks_peak",
+        "start_date": "2022-04-17",
+        "end_date": "2022-05-16",
+        "timezone": "UTC",
+        "case_id": "cooks_peak_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Cooks Peak Fire od 2022-04-17 do 2022-05-16 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Cooks Peak Fire",
+        "fire_slug": "cooks_peak",
+        "start_date": "2022-04-17",
+        "end_date": "2022-05-16",
+        "timezone": "UTC",
+        "case_id": "cooks_peak_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Cooks Peak Fire od 2022-04-17 do 2022-05-16 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    },
+    {
+        "fire": "Hermits Peak Fire",
+        "fire_slug": "hermits_peak",
+        "start_date": "2022-04-06",
+        "end_date": "2022-05-05",
+        "timezone": "UTC",
+        "case_id": "hermits_peak_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Hermits Peak Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Hermits Peak Fire",
+        "fire_slug": "hermits_peak",
+        "start_date": "2022-04-06",
+        "end_date": "2022-05-05",
+        "timezone": "UTC",
+        "case_id": "hermits_peak_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Hermits Peak Fire od 2022-04-06 do 2022-05-05 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Hermits Peak Fire",
+        "fire_slug": "hermits_peak",
+        "start_date": "2022-04-06",
+        "end_date": "2022-05-05",
+        "timezone": "UTC",
+        "case_id": "hermits_peak_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Hermits Peak Fire od 2022-04-06 do 2022-05-05 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    }
+]

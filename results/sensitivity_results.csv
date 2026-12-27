@@ -1,0 +1,13 @@
+scenario,method,best
+AHP,AHP,A
+AHP,TOPSIS,A
+AHP,PROMETHEE II,A
+AHP,DEXi,A
+Kakovost dokazov,AHP,A
+Kakovost dokazov,TOPSIS,A
+Kakovost dokazov,PROMETHEE II,A
+Kakovost dokazov,DEXi,A
+Hitrost obdelave,AHP,A
+Hitrost obdelave,TOPSIS,A
+Hitrost obdelave,PROMETHEE II,A
+Hitrost obdelave,DEXi,A

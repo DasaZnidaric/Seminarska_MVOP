@@ -1,0 +1,34 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+CASES_DIR = BASE_DIR / "cases"
+RESULTS_DIR = BASE_DIR / "results"
+LOGS_DIR = RESULTS_DIR / "logs"
+
+MODEL = "qwen2.5:7b"
+MODEL_ID = "845dbda0ea48"
+QUANTIZATION = "Q4_K_M"
+
+TEMPERATURE = 0.0
+SEED = 42
+
+NUM_CTX = 8192
+NUM_PREDICT = 1024
+
+TIMEOUT_SECONDS = 180
+MAX_TOOL_CALLS = 5
+MAX_LLM_CALLS = 7
+REPETITIONS = 2
+
+AREA_TOLERANCE = 0.01
+COUNT_TOLERANCE = 0
+
+SYSTEMS = ["A", "B", "C", "D", "E"]
+
+MIN_SOLVABLE_CORRECT = 20
+MIN_ABSTENTION_CORRECT = 10
+MAX_INVENTED_IDS = 0
+
+for folder in [CASES_DIR, RESULTS_DIR, LOGS_DIR]:
+    folder.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,82 @@
+[
+    {
+        "fire": "Moose Fire",
+        "fire_slug": "moose",
+        "start_date": "2022-07-17",
+        "end_date": "2022-08-15",
+        "timezone": "UTC",
+        "case_id": "moose_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Moose Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Moose Fire",
+        "fire_slug": "moose",
+        "start_date": "2022-07-17",
+        "end_date": "2022-08-15",
+        "timezone": "UTC",
+        "case_id": "moose_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Moose Fire od 2022-07-17 do 2022-08-15 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Moose Fire",
+        "fire_slug": "moose",
+        "start_date": "2022-07-17",
+        "end_date": "2022-08-15",
+        "timezone": "UTC",
+        "case_id": "moose_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Moose Fire od 2022-07-17 do 2022-08-15 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    },
+    {
+        "fire": "Bedrock Fire",
+        "fire_slug": "bedrock",
+        "start_date": "2023-07-23",
+        "end_date": "2023-08-21",
+        "timezone": "UTC",
+        "case_id": "bedrock_Q1",
+        "type": "lookup",
+        "question": "Kolikšna je kartirana površina požara Bedrock Fire po podatkih MTBS? Navedi površino v akrih in km2 ter identifikator vira.",
+        "available_data": [
+            "mtbs"
+        ]
+    },
+    {
+        "fire": "Bedrock Fire",
+        "fire_slug": "bedrock",
+        "start_date": "2023-07-23",
+        "end_date": "2023-08-21",
+        "timezone": "UTC",
+        "case_id": "bedrock_Q2",
+        "type": "spatial",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Bedrock Fire od 2023-07-23 do 2023-08-21 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "mtbs",
+            "firms"
+        ]
+    },
+    {
+        "fire": "Bedrock Fire",
+        "fire_slug": "bedrock",
+        "start_date": "2023-07-23",
+        "end_date": "2023-08-21",
+        "timezone": "UTC",
+        "case_id": "bedrock_Q3",
+        "type": "missing_data",
+        "question": "Koliko zaznav VIIRS NOAA-20 leži znotraj meje MTBS požara Bedrock Fire od 2023-07-23 do 2023-08-21 (vključno, UTC)? Upoštevaj confidence n in h, odstrani identične zapise in vključi točke na meji poligona. Navedi identifikatorje virov.",
+        "available_data": [
+            "firms"
+        ]
+    }
+]

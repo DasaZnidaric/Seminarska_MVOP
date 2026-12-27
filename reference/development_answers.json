@@ -1,0 +1,30 @@
+[
+    {
+        "fire": "Moose Fire",
+        "split": "development",
+        "event_id": "ID4537511409120220717",
+        "firms_file": "fire_archive_J1V-C2_868692.csv",
+        "start_date": "2022-07-17",
+        "end_date": "2022-08-15",
+        "timezone": "UTC",
+        "area_acres": 142291.0,
+        "area_km2": 575.83,
+        "detections_filtered": 5337,
+        "detections_inside": 3870,
+        "detections_outside": 1467
+    },
+    {
+        "fire": "Bedrock Fire",
+        "split": "development",
+        "event_id": "OR4397112254620230723",
+        "firms_file": "fire_archive_J1V-C2_868709.csv",
+        "start_date": "2023-07-23",
+        "end_date": "2023-08-21",
+        "timezone": "UTC",
+        "area_acres": 31663.0,
+        "area_km2": 128.14,
+        "detections_filtered": 4700,
+        "detections_inside": 2257,
+        "detections_outside": 2443
+    }
+]

@@ -1,0 +1,6 @@
+system,solvable_correct,solvable_total,success_pct,abstention_correct,abstention_total,abstention_pct,mean_seconds,p95_seconds,cost_per_100_eur,invented_ids,invalid_sources,errors,eligible
+A,24,24,100.0,12,12,100.0,0.0913,0.3555,0.0,0,0,0,True
+B,0,24,0.0,12,12,100.0,1.7564,2.4253,0.0,0,0,0,False
+C,0,24,0.0,8,12,66.67,6.1381,8.2053,0.0,4,4,0,False
+D,22,24,91.67,12,12,100.0,7.3883,10.4688,0.0,0,0,0,True
+E,24,24,100.0,12,12,100.0,71.2286,105.1064,0.0,0,0,0,True

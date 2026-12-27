@@ -1,0 +1,32 @@
+{
+    "model": "qwen2.5:7b",
+    "model_id": "845dbda0ea48",
+    "quantization": "Q4_K_M",
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 1024,
+    "timeout_seconds": 180,
+    "max_tool_calls": 5,
+    "max_llm_calls": 7,
+    "repetitions": 2,
+    "systems": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+    ],
+    "test_cases": 18,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.13.0",
+    "gpu": "NVIDIA GeForce RTX 4070",
+    "gpu_vram_mib": 12282,
+    "execution": {
+        "A": "CPU",
+        "B": "GPU",
+        "C": "GPU",
+        "D": "GPU",
+        "E": "CPU"
+    }
+}
